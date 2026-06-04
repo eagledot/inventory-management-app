@@ -1,0 +1,62 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "LENTRY-.#####",
+ "creation": "2026-05-27 11:10:07.292001",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ujhk",
+  "ledger_entry",
+  "balance_change"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ujhk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "Correpsonding Stock entry",
+   "fieldname": "ledger_entry",
+   "fieldtype": "Link",
+   "label": "Ledger Entry",
+   "options": "Stock Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "balance_change",
+   "fieldtype": "Float",
+   "label": "Balance Change",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-27 15:31:26.396594",
+ "modified_by": "Administrator",
+ "module": "Inventory Management",
+ "name": "Stock Ledger",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

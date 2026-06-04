@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "WAREHOUSE-.#####",
+ "creation": "2026-05-25 17:01:35.110754",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_fbky",
+  "location",
+  "quantity",
+  "id"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_fbky",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "Physical location for the warehouse",
+   "fieldname": "location",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Location",
+   "reqd": 1
+  },
+  {
+   "description": "unique id for a warehouse",
+   "fieldname": "id",
+   "fieldtype": "Data",
+   "label": "Id",
+   "reqd": 1
+  },
+  {
+   "description": "Quantity of stock",
+   "fieldname": "quantity",
+   "fieldtype": "Int",
+   "label": "Quantity",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-26 15:31:23.586418",
+ "modified_by": "Administrator",
+ "module": "Inventory Management",
+ "name": "Warehouse",
+ "naming_rule": "Expression",
+ "nsm_parent_field": "parent_warehouse",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
